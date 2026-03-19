@@ -1,0 +1,10 @@
+Subject: Welcome, $(name)!
+
+Hello $(name),
+
+Thank you for signing up! We are excited to have you with us.
+
+Here is your exclusive code: 123
+
+Best regards,
+The Team
