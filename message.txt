@@ -1,10 +1,7 @@
-Subject: Welcome, $(name)!
-
 Hello $(name),
 
-Thank you for signing up! We are excited to have you with us.
-
-Here is your exclusive code: 123
+Thank you for participating in this project. 
+Your cooperation helps in bringing this automation project one step forward.
 
 Best regards,
-The Team
+ausdotsn50
